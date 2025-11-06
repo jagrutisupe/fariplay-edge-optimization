@@ -1,4 +1,4 @@
-# FariPlay: Mobile Edge Computing Resource Optimization
+# FairPlay: Mobile Edge Computing Resource Optimization
 
 A MATLAB-based framework for optimizing computation resource utilization in mobile edge computing environments with aging-aware task scheduling.
 
@@ -36,3 +36,7 @@ Run any of the main analysis scripts:
 ## Results
 
 The project compares computation resource utilization between the two algorithms across different parameters (distance, device count, computation overhead).
+
+## Publication
+
+*Research paper forthcoming - will be added upon completion*
